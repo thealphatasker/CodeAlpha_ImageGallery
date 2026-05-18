@@ -9,17 +9,17 @@
 }
 
 :root {
-  /* Color Palette */
-  --primary-color: #2563eb;
-  --secondary-color: #7c3aed;
-  --accent-color: #f59e0b;
-  --dark-bg: #0f172a;
-  --dark-secondary: #1e293b;
-  --dark-tertiary: #334155;
+  /* Color Palette - Unique Teal & Coral Theme */
+  --primary-color: #14b8a6;
+  --secondary-color: #06b6d4;
+  --accent-color: #f43f5e;
+  --dark-bg: #0a0e1a;
+  --dark-secondary: #1a1f35;
+  --dark-tertiary: #2d3548;
   --light-text: #f1f5f9;
   --gray-text: #94a3b8;
   --white: #ffffff;
-  --overlay-dark: rgba(15, 23, 42, 0.95);
+  --overlay-dark: rgba(10, 14, 26, 0.95);
 
   /* Spacing */
   --spacing-xs: 0.5rem;
